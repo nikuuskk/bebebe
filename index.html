@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Атлас 39 сетевых протоколов и технологий.">
+<title>Пакет — атлас интернет-протоколов</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="wrap mast">
+  <a class="brand" href="#">◈ <strong>ПАКЕТ</strong></a>
+  <nav aria-label="Разделы"><a href="#routes">Сценарии</a><a href="#catalog">Каталог</a></nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div><p class="eyebrow">АТЛАС СЕТЕВЫХ ПРОТОКОЛОВ</p><h1>Как устроен<br><em>интернет.</em></h1><p class="intro">От подключения к Wi-Fi до загрузки страницы. 39 тем, связанных по тому, какую задачу они решают в сети.</p><a class="cta" href="#catalog">Открыть каталог <span>↘</span></a></div>
+    <div class="diagram" aria-hidden="true">
+      <div class="diagram-label">КЛИЕНТ <span>→</span> СЕРВЕР</div>
+      <div class="stack"><div><span>04 /</span> HTTP <i>запрос</i></div><div><span>03 /</span> TLS <i>защита</i></div><div><span>02 /</span> TCP <i>доставка</i></div><div><span>01 /</span> IP <i>маршрут</i></div></div>
+      <div class="diagram-note">HTTPS ПОВЕРХ TCP</div>
+    </div>
+  </section>
+  <section id="routes" class="section">
+    <p class="eyebrow">ПРОТОКОЛЫ В ДЕЙСТВИИ</p><h2>Сетевые сценарии</h2>
+    <div id="route-buttons" class="pills" aria-label="Выбрать сценарий"></div>
+    <div id="route-content" aria-live="polite"></div>
+  </section>
+  <section id="catalog" class="section">
+    <h2>Каталог</h2>
+    <label class="search"><span>Поиск по каталогу</span><input id="query" type="search" placeholder="Например, DNS или почта"></label>
+    <div id="filters" class="pills" aria-label="Фильтр по темам"></div>
+    <p id="count" class="eyebrow" role="status"></p>
+    <div id="results"></div>
+    <noscript>Для поиска и просмотра карточек включите JavaScript. Материалы находятся в файле data.js.</noscript>
+  </section>
+</main>
+<footer class="wrap mast"><span>ПАКЕТ · Учебный проект</span><a href="https://protocol-explorer-alpha.vercel.app/">Источник — Protocol Explorer ↗</a></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <button class="close" type="button" aria-label="Закрыть карточку">×</button>
+  <div id="detail-content"></div>
+</dialog>
+</body>
+</html>
